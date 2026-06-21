@@ -1,0 +1,65 @@
+{
+  "name": "codeckit",
+  "version": "0.1.0",
+  "description": "Tiny, isomorphic Base64 / Base64URL / hex codec — string and Uint8Array, Node and browser, no Buffer. Zero dependencies.",
+  "keywords": [
+    "base64",
+    "base64url",
+    "hex",
+    "encode",
+    "decode",
+    "uint8array",
+    "isomorphic",
+    "buffer",
+    "utf8",
+    "typescript",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "author": "Tung Tran (https://github.com/trananhtung)",
+  "homepage": "https://github.com/trananhtung/codeckit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trananhtung/codeckit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/trananhtung/codeckit/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  }
+}
