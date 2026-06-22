@@ -1,6 +1,6 @@
 {
   "name": "codeckit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tiny, isomorphic Base64 / Base64URL / hex codec — string and Uint8Array, Node and browser, no Buffer. Zero dependencies.",
   "keywords": [
     "base64",
